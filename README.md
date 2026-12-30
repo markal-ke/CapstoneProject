@@ -17,13 +17,15 @@ There are two applications to run at this moment. These are meant to be run loca
 -The MongoDB Server
 
 To start the application through VSCode:
-
+----------------------------------------
 cd CapstoneProject
 cd Capstone-Project-PC
 cd DeliveryApp
 npm run dev
---------------------------------
-To start MongoDB server:
+
+
+To start MongoDB server through VSCode:
+----------------------------------------
 
 cd CapstoneProject
 cd Capstone-Project-PC
