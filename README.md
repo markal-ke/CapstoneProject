@@ -13,24 +13,24 @@ How to start the application
 
 There are two applications to run at this moment. These are meant to be run locally:
 
--The Application
--The MongoDB Server
+- The Application
+- The MongoDB Server
 
 To start the application through VSCode:
 ----------------------------------------
-cd CapstoneProject
-cd Capstone-Project-PC
-cd DeliveryApp
-npm run dev
+- cd CapstoneProject
+- cd Capstone-Project
+- cd DeliveryApp
+- npm run dev
 
 
 To start MongoDB server through VSCode:
 ----------------------------------------
 
-cd CapstoneProject
-cd Capstone-Project-PC
-cd Ex2
-npm start
+- cd CapstoneProject
+- cd Capstone-Project-PC
+- cd Ex2
+- npm start
 
 Once both are active you can explore the application and add to the DB.
 
