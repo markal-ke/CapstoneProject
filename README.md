@@ -10,6 +10,8 @@ This is List Counter / Creator, an application to assist in the collection of pa
 
 How to start the application
 -----------------------------
+Pull this into VSCode to start it through the 'git clone' action
+
 
 There are two applications to run at this moment. These are meant to be run locally:
 
